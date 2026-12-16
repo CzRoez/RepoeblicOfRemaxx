@@ -130,7 +130,7 @@
             "ZombX"
         ],
         "description": "AnimeKhor Donghua Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 69180,
+        "fileSize": 67088,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -140,7 +140,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animekhor.org/&size=32",
         "apiVersion": 1,
-        "fileHash": "sha256-3a6f28bb95f36625d25a1f1bea89eb87b4ac5e8223530efa1a96d50f70954058"
+        "fileHash": "sha256-71e6a4b85ad53df04df483b240e5c233cd0fed89ec51e550d5f799aeb7b03b74"
     },
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Animexin.cs3",
@@ -326,6 +326,30 @@
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghuastream.org/&size=32",
         "apiVersion": 1,
         "fileHash": "sha256-ed0dc30a0febb3cf3e6d301e92ddfab6144c85951df0cc1ec26c8a67c553bd81"
+    },
+    {
+        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/DonghuaWorld.cs3",
+        "status": 1,
+        "version": 28,
+        "name": "DonghuaWorld",
+        "internalName": "DonghuaWorld",
+        "authors": [
+            "Phisher98",
+            "H\u00e1nL\u00ec",
+            "ZombX"
+        ],
+        "description": "DonghuaWorld Donghua Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 67572,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "AnimeMovie",
+            "Anime",
+            "OVA"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghuaworld.com/&size=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-a7958eccd90990919c5fcc1da8e527bc3c988cb15ca79cf3622d78f1fa9e320f"
     },
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Donghub.cs3",
