@@ -49,7 +49,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/AnichinMoe.cs3",
         "status": 1,
-        "version": 65,
+        "version": 66,
         "name": "AnichinMoe",
         "internalName": "AnichinMoe",
         "authors": [
@@ -58,7 +58,7 @@
             "H\u00e1nL\u00ec"
         ],
         "description": "AnichinMoe Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 140300,
+        "fileSize": 140796,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -68,7 +68,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://anichin.club&size=64",
         "apiVersion": 1,
-        "fileHash": "sha256-0b08903bde61caea3feb50b94d1223c79ca0db44a5e1d3f2e21c2b5a8bec6eda"
+        "fileHash": "sha256-a17e99b97a9245d1bb316586908a03c0f4a0fecbf7d0ab469d88325fd7b7dfbe"
     },
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Animasu.cs3",
@@ -190,6 +190,80 @@
         "fileHash": "sha256-364e82bc397725e2defda6d5fe77b0673aff8ffe5c0a916e0df4ff042ad7d5c3"
     },
     {
+        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/BiliBili.cs3",
+        "status": 1,
+        "version": 50,
+        "name": "BiliBili",
+        "internalName": "BiliBili",
+        "authors": [
+            "Hexated",
+            "H\u00e1nL\u00ec",
+            "ZombX"
+        ],
+        "description": "BILI BILI STREAMING ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 96996,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bilibili.com/ms&size=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-3f41f672dd7b9d79ef93426af8588502ed19f429f2d0af63d82552501e12ea65"
+    },
+    {
+        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/CA3D.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "CA3D",
+        "internalName": "CA3D",
+        "authors": [
+            "kraptor123",
+            "ZombX",
+            "H\u00e1nL\u00ec"
+        ],
+        "description": "CA3D Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 36846,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "AnimeMovie",
+            "Anime",
+            "OVA"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ca3d.site&size=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-97bdd496ad8886950c50a8ac24b7ee74165c8539232e43c1912933fbf7854f0d"
+    },
+    {
+        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/CGVindo.cs3",
+        "status": 1,
+        "version": 86,
+        "name": "CGVindo",
+        "internalName": "CGVindo",
+        "authors": [
+            "Hexated",
+            "Dromz",
+            "H\u00e1nL\u00ec",
+            "ZombX"
+        ],
+        "description": "CGV And Series Streaming ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 48029,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Anime",
+            "Movie"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cgvindo.bond&size=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-4b5912e75a7bd7773d5db61cc354b0fc3a34412c9efa316bcc494287dde3dafe"
+    },
+    {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/CGVMovie.cs3",
         "status": 1,
         "version": 238,
@@ -304,30 +378,6 @@
         "fileHash": "sha256-4840efd21e2ba5958988b60fde8abbf392574bc62a66e352c11640c5c1f13450"
     },
     {
-        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/DonghuaStream.cs3",
-        "status": 1,
-        "version": 25,
-        "name": "DonghuaStream",
-        "internalName": "DonghuaStream",
-        "authors": [
-            "Phisher98",
-            "ZombX",
-            "H\u00e1nL\u00ec"
-        ],
-        "description": "DonghuaStream Donghua Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 76447,
-        "repositoryUrl": "https://github.com/HánLì/ZombX",
-        "language": "id",
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghuastream.org/&size=32",
-        "apiVersion": 1,
-        "fileHash": "sha256-ed0dc30a0febb3cf3e6d301e92ddfab6144c85951df0cc1ec26c8a67c553bd81"
-    },
-    {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Donghub.cs3",
         "status": 1,
         "version": 29,
@@ -347,7 +397,7 @@
             "Anime",
             "OVA"
         ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghub.vip&size=32",
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://donghive.vip&size=64",
         "apiVersion": 1,
         "fileHash": "sha256-7ff9315373c1d0d2ca2958d53050bbf94cf1f950a7aff1dfd78aac7ca4981196"
     },
@@ -516,6 +566,30 @@
         "fileHash": "sha256-98367e983a815a43ea84d319527e1f16ea548ad1e23ebc0578b63729847e0306"
     },
     {
+        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Idlix.cs3",
+        "status": 1,
+        "version": 35,
+        "name": "Idlix",
+        "internalName": "Idlix",
+        "authors": [
+            "Hexated",
+            "H\u00e1nL\u00ec",
+            "ZombX"
+        ],
+        "description": "IDLIX Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 83302,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://idlixian.com&size=32",
+        "apiVersion": 1,
+        "fileHash": "sha256-bc78793bb655cc1796e9a047a962010cb7df17ec04721cb9954bf335f4031f38"
+    },
+    {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/IndoMaxx.cs3",
         "status": 1,
         "version": 18,
@@ -536,30 +610,6 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://idmxl.ink&size=32",
         "apiVersion": 1
-    },
-    {
-        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Idlix.cs3",
-        "status": 1,
-        "version": 29,
-        "name": "Idlix",
-        "internalName": "Idlix",
-        "authors": [
-            "Hexated",
-            "H\u00e1nL\u00ec",
-            "ZombX"
-        ],
-        "description": "IDLIX Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 67124,
-        "repositoryUrl": "https://github.com/HánLì/ZombX",
-        "language": "id",
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "AsianDrama"
-        ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://idlixian.com&size=32",
-        "apiVersion": 1,
-        "fileHash": "sha256-f338e7d9d126fe43cab0f4557ff42536427d2efbf96eae302ec6a5ba17583abf"
     },
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/IndoMax21.cs3",
@@ -770,7 +820,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Kuronime.cs3",
         "status": 1,
-        "version": 42,
+        "version": 46,
         "name": "Kuronime",
         "internalName": "Kuronime",
         "authors": [
@@ -779,7 +829,7 @@
             "ZombX"
         ],
         "description": "Kuronime AnimeKu Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 34114,
+        "fileSize": 36512,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -789,7 +839,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kuronime.moe&size=32",
         "apiVersion": 1,
-        "fileHash": "sha256-2637d6226de98d100344472d0eb47a26b00f41328947a7df035d3a794bed5932"
+        "fileHash": "sha256-5bb2a698eb82a1cd537b34546867b5af31e575cd69b296a53bde6bcd9528ebfc"
     },
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/LayarKaca21.cs3",
@@ -816,9 +866,33 @@
         "fileHash": "sha256-2dbbd53e64820fb17fbe3b8e7fe2820224cbef693fd838199d6b98d996602dd6"
     },
     {
+        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/M3UPlayer.cs3",
+        "status": 1,
+        "version": 28,
+        "name": "M3UPlayer",
+        "internalName": "M3UPlayer",
+        "authors": [
+            "Hexated",
+            "H\u00e1nL\u00ec",
+            "ZombX"
+        ],
+        "description": "SETTING and ADD YOUR OWN OR OTHER M3U PLAYER Ex IPTV Playlist ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 58652,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/IlGHSmmkeGDyGirBR7g_Vf3JBOB-xHKvyzPuQ_myQhFYA25FZeHfOwRfdz4-eekDWm0Ugy2EXnWeo2tggmND",
+        "apiVersion": 1,
+        "fileHash": "sha256-0a843780dd10bc6f77cf9bf1178b60b7eb96214f40d3a06e6997879fd5461a01"
+    },
+    {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/MovieBoxIN.cs3",
         "status": 1,
-        "version": 26,
+        "version": 58,
         "name": "MovieBoxIN",
         "internalName": "MovieBoxIN",
         "authors": [
@@ -826,7 +900,7 @@
             "ZombX","Phisher98"
         ],
         "description": "MovieBoxIN - Streaming Movie and Series ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 71995,
+        "fileSize": 89280,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -837,33 +911,9 @@
         "apiVersion": 1
     },
     {
-        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/MovieBox.cs3",
-        "status": 1,
-        "version": 18,
-        "name": "MovieBox",
-        "internalName": "MovieBox",
-        "authors": [
-            "H\u00e1nL\u00ec",
-            "ZombX"
-        ],
-        "description": "MovieBox - Streaming Movie and Series ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 44389,
-        "repositoryUrl": "https://github.com/HánLì/ZombX",
-        "language": "id",
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "Anime",
-            "AsianDrama"
-        ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://moviebox.ph&size=32",
-        "apiVersion": 1,
-        "fileHash": "sha256-267a7e6b94dc482343a7014a7d403aaf83bb7e651f06b502a8c45512efd29331"
-    },
-    {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/MovieBoxPH.cs3",
         "status": 1,
-        "version": 9,
+        "version": 15,
         "name": "MovieBoxPH",
         "internalName": "MovieBoxPH",
         "authors": [
@@ -871,7 +921,7 @@
             "ZombX"
         ],
         "description": "MovieBoxPH - Streaming Movie and Series ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 38394,
+        "fileSize": 45435,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -882,7 +932,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://moviebox.ph&size=32",
         "apiVersion": 1,
-        "fileHash": "sha256-1a8f9907c968e589c73e53a041fbe9824929f06d1c24834831ca45c8cb694ee1"
+        "fileHash": "sha256-ef8e30217ba54f0e5aefcb3666449c4c26ab4110cafcc6b88f0744469bb909e8"
     },
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/NgeFilm.cs3",
@@ -1097,56 +1147,9 @@
         "fileHash": "sha256-3e8871f6cd9ca030a4d49231a6529fe09678141b66ce41982dab07b45f0071df"
     },
     {
-        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/SFlix.cs3",
-        "status": 1,
-        "version": 4,
-        "name": "SFlix",
-        "internalName": "SFlix",
-        "authors": [
-            "Hexated",
-            "H\u00e1nL\u00ec",
-            "ZombX"
-        ],
-        "description": "SFLIX Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 43699,
-        "repositoryUrl": "https://github.com/HánLì/ZombX",
-        "language": "id",
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "AsianDrama"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/RpCpuX/Cuklik/refs/heads/main/download.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-8e52005b988fed76c9e58e946f0cb0fcba156b3120ed0ed46925900d36a4fdf5"
-    },
-    {
-        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/ToonHub.cs3",
-        "status": 1,
-        "version": 19,
-        "name": "ToonHub",
-        "internalName": "ToonHub",
-        "authors": [
-            "H\u00e1nL\u00ec",
-            "ZombX"
-        ],
-        "description": "Toonhub4u Anime Movie( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 32769,
-        "repositoryUrl": "https://github.com/HánLì/ZombX",
-        "language": "id",
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://toonhub4u.co/&size=64",
-        "apiVersion": 1,
-        "fileHash": "sha256-779963d335f5bb371758a2f67df8d94fe7882ca8d3224c05576a97003180b7f1"
-    },
-    {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/YouTube.cs3",
         "status": 1,
-        "version": 23,
+        "version": 29,
         "name": "YouTube",
         "internalName": "YouTube",
         "authors": [
@@ -1154,7 +1157,7 @@
             "ZombX"
         ],
         "description": "YOUTUBE DONGHUA Streaming ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 33287,
+        "fileSize": 33768,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -1164,7 +1167,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.youtube.com/&size=128",
         "apiVersion": 1,
-        "fileHash": "sha256-ea7ced17a4fc6875442b34c19f96c545a3b030abb53358a8772357163619a0ff"
+        "fileHash": "sha256-1854eb095afe962031d624d284102134d1ea98a0619bc0d5a9b9d9e4c96a523b"
     },
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/YunshanID.cs3",

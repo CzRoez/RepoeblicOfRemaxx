@@ -190,6 +190,80 @@
         "fileHash": "sha256-364e82bc397725e2defda6d5fe77b0673aff8ffe5c0a916e0df4ff042ad7d5c3"
     },
     {
+        "url": "( PLUGIN  LOCKED ! Only ACCES in VIP APP)/BiliBili.cs3",
+        "status": 1,
+        "version": 50,
+        "name": "BiliBili ( PLUGIN  LOCKED ! Only ACCES in VIP APP)",
+        "internalName": "BiliBili ( PLUGIN  LOCKED ! Only ACCES in VIP APP)",
+        "authors": [
+            "Hexated",
+            "H\u00e1nL\u00ec",
+            "ZombX"
+        ],
+        "description": "BILI BILI STREAMING ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 96996,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bilibili.com/ms&size=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-3f41f672dd7b9d79ef93426af8588502ed19f429f2d0af63d82552501e12ea65"
+    },
+    {
+        "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)/CA3D.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "CA3D ( PLUGIN  LOCKED ! Only ACCES in VIP APP)",
+        "internalName": "CA3D( PLUGIN  LOCKED ! Only ACCES in VIP APP)",
+        "authors": [
+            "kraptor123",
+            "ZombX",
+            "H\u00e1nL\u00ec"
+        ],
+        "description": "CA3D Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 36846,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "AnimeMovie",
+            "Anime",
+            "OVA"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ca3d.site&size=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-97bdd496ad8886950c50a8ac24b7ee74165c8539232e43c1912933fbf7854f0d"
+    },
+    {
+        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/CGVindo.cs3",
+        "status": 1,
+        "version": 86,
+        "name": "CGVindo",
+        "internalName": "CGVindo",
+        "authors": [
+            "Hexated",
+            "Dromz",
+            "H\u00e1nL\u00ec",
+            "ZombX"
+        ],
+        "description": "CGV And Series Streaming ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 48029,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Anime",
+            "Movie"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cgvindo.bond&size=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-4b5912e75a7bd7773d5db61cc354b0fc3a34412c9efa316bcc494287dde3dafe"
+    },
+    {
         "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)CGVMovie.cs3",
         "status": 1,
         "version": 238,
@@ -816,6 +890,30 @@
         "fileHash": "sha256-2dbbd53e64820fb17fbe3b8e7fe2820224cbef693fd838199d6b98d996602dd6"
     },
     {
+        "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/M3UPlayer.cs3",
+        "status": 1,
+        "version": 28,
+        "name": "M3UPlayer",
+        "internalName": "M3UPlayer",
+        "authors": [
+            "Hexated",
+            "H\u00e1nL\u00ec",
+            "ZombX"
+        ],
+        "description": "SETTING and ADD YOUR OWN OR OTHER M3U PLAYER Ex IPTV Playlist ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
+        "fileSize": 58652,
+        "repositoryUrl": "https://github.com/HánLì/ZombX",
+        "language": "id",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/IlGHSmmkeGDyGirBR7g_Vf3JBOB-xHKvyzPuQ_myQhFYA25FZeHfOwRfdz4-eekDWm0Ugy2EXnWeo2tggmND",
+        "apiVersion": 1,
+        "fileHash": "sha256-0a843780dd10bc6f77cf9bf1178b60b7eb96214f40d3a06e6997879fd5461a01"
+    },
+    {
         "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)MovieBoxIN.cs3",
         "status": 1,
         "version": 26,
@@ -1146,7 +1244,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/YouTube.cs3",
         "status": 1,
-        "version": 23,
+        "version": 29,
         "name": "YouTube",
         "internalName": "YouTube",
         "authors": [
@@ -1154,7 +1252,7 @@
             "ZombX"
         ],
         "description": "YOUTUBE DONGHUA Streaming ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 33287,
+        "fileSize": 33768,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -1164,7 +1262,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.youtube.com/&size=128",
         "apiVersion": 1,
-        "fileHash": "sha256-ea7ced17a4fc6875442b34c19f96c545a3b030abb53358a8772357163619a0ff"
+        "fileHash": "sha256-1854eb095afe962031d624d284102134d1ea98a0619bc0d5a9b9d9e4c96a523b"
     },
     {
         "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)YunshanID.cs3",
