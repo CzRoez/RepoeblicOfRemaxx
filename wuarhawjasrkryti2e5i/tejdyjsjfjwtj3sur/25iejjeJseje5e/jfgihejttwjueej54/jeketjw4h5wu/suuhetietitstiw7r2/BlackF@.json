@@ -73,7 +73,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Animasu.cs3",
         "status": 1,
-        "version": 10,
+        "version": 14,
         "name": "Animasu",
         "internalName": "Animasu",
         "authors": [
@@ -81,7 +81,7 @@
             "ZombX"
         ],
         "description": "Animasu \u2014 Streaming Anime Sub Indo ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 45406,
+        "fileSize": 45404,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -91,7 +91,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animasu.com&size=32",
         "apiVersion": 1,
-        "fileHash": "sha256-9e42de84fe7ddb9093ed4f375448cae251f297b7b6b37ce8214498004ecb3299"
+        "fileHash": "sha256-976df07ccfaa133536703d121ad013dc25f74f14d156065a301b9b972f26531a"
     },
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/AnimeIndo.cs3",
@@ -121,7 +121,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/AnimeKhor.cs3",
         "status": 1,
-        "version": 131,
+        "version": 132,
         "name": "AnimeKhor",
         "internalName": "AnimeKhor",
         "authors": [
@@ -130,7 +130,7 @@
             "ZombX"
         ],
         "description": "AnimeKhor Donghua Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-            "fileSize": 209302,
+        "fileSize": 208862,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -138,9 +138,9 @@
             "Anime",
             "OVA"
         ],
-        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animekhor.org/&size=32",
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animekhor.org/&size=64",
         "apiVersion": 1,
-        "fileHash": "sha256-b4a52b79b412d9932602c265ad55ae26945fe5aaa1d248b79af4d926aa957aa1"
+        "fileHash": "sha256-c9f0b5640e5be73b0bad589fb00e143c319f80c929778992c96a0fed490cb229"
     },
     {
         "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)Animexin.cs3",
@@ -614,7 +614,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Idlix.cs3",
         "status": 1,
-        "version": 29,
+        "version": 35,
         "name": "Idlix",
         "internalName": "Idlix",
         "authors": [
@@ -623,7 +623,7 @@
             "ZombX"
         ],
         "description": "IDLIX Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 67124,
+        "fileSize": 83302,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -633,7 +633,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://idlixian.com&size=32",
         "apiVersion": 1,
-        "fileHash": "sha256-f338e7d9d126fe43cab0f4557ff42536427d2efbf96eae302ec6a5ba17583abf"
+        "fileHash": "sha256-bc78793bb655cc1796e9a047a962010cb7df17ec04721cb9954bf335f4031f38"
     },
     {
         "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)IndoMax21.cs3",
@@ -844,7 +844,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/Kuronime.cs3",
         "status": 1,
-        "version": 42,
+        "version": 46,
         "name": "Kuronime",
         "internalName": "Kuronime",
         "authors": [
@@ -853,7 +853,7 @@
             "ZombX"
         ],
         "description": "Kuronime AnimeKu Anime and Movies ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 34114,
+        "fileSize": 36512,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -863,7 +863,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kuronime.moe&size=32",
         "apiVersion": 1,
-        "fileHash": "sha256-2637d6226de98d100344472d0eb47a26b00f41328947a7df035d3a794bed5932"
+        "fileHash": "sha256-5bb2a698eb82a1cd537b34546867b5af31e575cd69b296a53bde6bcd9528ebfc"
     },
     {
         "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)LayarKaca21.cs3",
@@ -892,7 +892,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/M3UPlayer.cs3",
         "status": 1,
-        "version": 28,
+        "version": 35,
         "name": "M3UPlayer",
         "internalName": "M3UPlayer",
         "authors": [
@@ -901,7 +901,7 @@
             "ZombX"
         ],
         "description": "SETTING and ADD YOUR OWN OR OTHER M3U PLAYER Ex IPTV Playlist ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 58652,
+        "fileSize": 64525,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -911,7 +911,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/IlGHSmmkeGDyGirBR7g_Vf3JBOB-xHKvyzPuQ_myQhFYA25FZeHfOwRfdz4-eekDWm0Ugy2EXnWeo2tggmND",
         "apiVersion": 1,
-        "fileHash": "sha256-0a843780dd10bc6f77cf9bf1178b60b7eb96214f40d3a06e6997879fd5461a01"
+        "fileHash": "sha256-08d94115ba4e6b39577ca67e076889076b24bf5ba76bcbb3ef8b5ecba4405137"
     },
     {
         "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)MovieBoxIN.cs3",
@@ -961,7 +961,7 @@
     {
         "url": "https://github.com/CzRoez/RepoeblicOfRemaxx/raw/refs/heads/main/wuarhawjasrkryti2e5i/tejdyjsjfjwtj3sur/25iejjeJseje5e/jfgihejttwjueej54/jeketjw4h5wu/suuhetietitstiw7r2/whtsrjwhwte5j/etjsuwjsjwu25i724/wtnjwtituevt/jethsadgagw5i2/2rbqyayh3jejyie/bsswhU2uegajfh/sguwfhrsjejfjejescd/MovieBoxPH.cs3",
         "status": 1,
-        "version": 9,
+        "version": 15,
         "name": "MovieBoxPH",
         "internalName": "MovieBoxPH",
         "authors": [
@@ -969,7 +969,7 @@
             "ZombX"
         ],
         "description": "MovieBoxPH - Streaming Movie and Series ( Make Sure Ur Internet is Stable ! if No Links Video or Plugin Not Loaded, ON-OFF ( DATA/WIFI ) or AIRPLANE mode ) Bcz Sometimes Network or Providers ISSUES !",
-        "fileSize": 38394,
+        "fileSize": 45435,
         "repositoryUrl": "https://github.com/HánLì/ZombX",
         "language": "id",
         "tvTypes": [
@@ -980,7 +980,7 @@
         ],
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://moviebox.ph&size=32",
         "apiVersion": 1,
-        "fileHash": "sha256-1a8f9907c968e589c73e53a041fbe9824929f06d1c24834831ca45c8cb694ee1"
+        "fileHash": "sha256-ef8e30217ba54f0e5aefcb3666449c4c26ab4110cafcc6b88f0744469bb909e8"
     },
     {
         "url": " ( PLUGIN  LOCKED ! Only ACCES in VIP APP)NgeFilm.cs3",
